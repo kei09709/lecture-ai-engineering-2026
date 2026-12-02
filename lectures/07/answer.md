@@ -44,7 +44,7 @@
       + environment {
           + variables = {
               + "MODEL_ID"                = "us.amazon.nova-lite-v1:0"
-              + "SHARED_BEDROCK_ROLE_ARN" = "arn:aws:iam::801829805030:role/simplechat-shared-bedrock"
+              + "SHARED_BEDROCK_ROLE_ARN" = "arn:aws:iam::XXXXXX:role/simplechat-shared-bedrock"
             }
         }
 
@@ -64,7 +64,7 @@
 ```text
 Apply complete! Resources: 36 added, 0 changed, 0 destroyed.
 
-https://d23o9j0lso0twf.cloudfront.net
+https://XXXXXX.cloudfront.net
 
 HTTP/2 401 
 
@@ -155,4 +155,4 @@ Destroy complete! Resources: 36 destroyed.
 - state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：
 Versions: 15 件を削除しました。
 DeleteMarkers: 9 件を削除しました。
-バケット simplechat-tfstate-468015345492-us-east-1 を削除しました。
+バケット simplechat-tfstate-XXXXXX-us-east-1 を削除しました。
